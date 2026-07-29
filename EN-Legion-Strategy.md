@@ -1,6 +1,6 @@
 # Legion on the strategic map
 
-[Overview](EN-Home) · [Русский](RU-Legion-Strategy)
+[Overview](EN-Home) · [Legion units](EN-Legion-Units) · [Ernie campaign](EN-Ernie-Campaign) · [Русский](RU-Legion-Strategy)
 
 On **Ernie**, the Legion runs Fort L'Eau Bleu (sector I7) through a regional HQ. On the satellite map, squads show a **role** icon and a **current task** on hover.
 

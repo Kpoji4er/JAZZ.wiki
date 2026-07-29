@@ -1,21 +1,25 @@
 # JAZZ player guide
 
-Bilingual showcase for the **JAZZ** overhaul of Jagged Alliance 3: combat, weapons, and the strategic map — concrete player-facing rules, not implementation details.
+Bilingual showcase for the **JAZZ** overhaul of *Jagged Alliance 3*: Ernie demo, combat, arsenal, mercs/perks, Legion units and satellite strategy.
 
 [Русский](RU-Home)
 
 ## Sections
 
 - [What is JAZZ](EN-About)
+- [Ernie campaign](EN-Ernie-Campaign) — map, quests, key sectors
 - [Combat and accuracy](EN-Combat-and-Accuracy)
 - [Weapon classes](EN-Weapon-Classes)
 - [Combat actions](EN-Combat-Actions)
 - [Weapons and components](EN-Weapons-and-Ammo)
-- [Weapon catalog by tier (stats, RU)](Weapons-Catalog)
-- [Legion on the strategic map](EN-Legion-Strategy)
+- [Weapon catalog (stats)](Weapons-Catalog)
+- [Mercenaries](EN-Mercenaries) — AIM / JA1·2 wave
+- [Perks](EN-Perks) — named vs class techniques
+- [Legion units](EN-Legion-Units) — T1–T4 and gear tier
+- [Legion on the strategic map](EN-Legion-Strategy) — satellite squad roles
 
 ## How to read this
 
-In the normal JAZZ UI there is **no exact hit chance percent**: effect strength is shown with `+` and `−`. Exact percentages appear only with modding/debug tools enabled.
+Normal UI has **no raw hit %**: effects show as `+` / `−` (percents with debug tools).
 
-Rules and roles live on the showcase pages. Full per-family stat tables are published here from generated `docs/wiki/weapons/` (CSV → generator → wiki). The detailed catalog is currently Russian.
+Where readiness is uneven (some named perks, mainland, EN loc) the pages say so explicitly.

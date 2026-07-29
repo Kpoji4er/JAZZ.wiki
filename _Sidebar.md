@@ -6,19 +6,27 @@
 **Русский**
 - [Обзор](RU-Home)
 - [Что такое JAZZ](RU-About)
+- [Кампания на Эрни](RU-Ernie-Campaign)
 - [Бой и точность](RU-Combat-and-Accuracy)
 - [Классы оружия](RU-Weapon-Classes)
 - [Боевые действия](RU-Combat-Actions)
 - [Оружие и компоненты](RU-Weapons-and-Ammo)
+- [Наёмники](RU-Mercenaries)
+- [Перки](RU-Perks)
+- [Юниты Легиона](RU-Legion-Units)
 - [Легион на стратегии](RU-Legion-Strategy)
 
 **English**
 - [Overview](EN-Home)
 - [What is JAZZ](EN-About)
+- [Ernie campaign](EN-Ernie-Campaign)
 - [Combat and accuracy](EN-Combat-and-Accuracy)
 - [Weapon classes](EN-Weapon-Classes)
 - [Combat actions](EN-Combat-Actions)
 - [Weapons and components](EN-Weapons-and-Ammo)
+- [Mercenaries](EN-Mercenaries)
+- [Perks](EN-Perks)
+- [Legion units](EN-Legion-Units)
 - [Legion on the strategic map](EN-Legion-Strategy)
 
 **Каталог оружия**

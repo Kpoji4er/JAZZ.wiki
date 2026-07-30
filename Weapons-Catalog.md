@@ -23,9 +23,9 @@
 | [undefined](Weapons-Revolver) | `Revolver` | 13 | 1, 2, 3 |
 | [undefined](Weapons-Submachine-Gun) | `SubmachineGun` | 23 | 1, 2, 3 |
 | [undefined](Weapons-Carbine) | `Carbine` | 14 | 1, 2, 3 |
-| [undefined](Weapons-Assault-Rifle) | `AssaultRifle` | 17 | 1, 2, 3 |
+| [undefined](Weapons-Assault-Rifle) | `AssaultRifle` | 16 | 1, 2, 3 |
 | [undefined](Weapons-Battle-Rifle) | `BattleRifle` | 15 | 1, 2 |
-| [undefined](Weapons-Sniper-Rifle) | `SniperRifle` | 18 | 1, 2, 3 |
+| [undefined](Weapons-Sniper-Rifle) | `SniperRifle` | 19 | 1, 2, 3 |
 | [undefined](Weapons-Light-Machine-Gun) | `LightMachineGun` | 9 | 1, 2, 3 |
 | [undefined](Weapons-Machine-Gun) | `MachineGun` | 10 | 1, 2, 3 |
 | [undefined](Weapons-Shotgun) | `Shotgun` | 12 | 1, 2, 3 |

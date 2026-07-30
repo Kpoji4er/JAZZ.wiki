@@ -4,7 +4,7 @@
 > [Showcase RU](RU-Weapons-and-Ammo) · [Showcase EN](EN-Weapons-and-Ammo) · [Full catalog index](Weapons-Catalog)
 # Энциклопедия оружия JAZZ
 
-Это полный справочник основных классов стрелкового оружия: 157 предметов, 144 обычных tiered-вариантов, 10 уникальных и 3 пока без balance-tier. Числа берутся из канонических таблиц документации, а не из Google Sheets.
+Это полный справочник основных классов стрелкового оружия: 161 предметов, 144 обычных tiered-вариантов, 10 уникальных и 7 пока без balance-tier. Числа берутся из канонических таблиц документации, а не из Google Sheets.
 
 ## Как устроены тиры
 
@@ -18,17 +18,17 @@
 
 | Семейство | Класс данных | Оружий | Тиры |
 |---|---|---:|---|
-| [Пистолеты](Weapons-Pistol) | `Pistol` | 24 | 1, 2, 3 |
-| [Автоматические пистолеты](Weapons-Autopistol) | `Autopistol` | 6 | 1, 2 |
-| [Револьверы](Weapons-Revolver) | `Revolver` | 13 | 1, 2, 3 |
-| [Пистолеты-пулемёты](Weapons-Submachine-Gun) | `SubmachineGun` | 22 | 1, 2, 3 |
-| [Карабины](Weapons-Carbine) | `Carbine` | 13 | 1, 2, 3 |
-| [Штурмовые винтовки](Weapons-Assault-Rifle) | `AssaultRifle` | 17 | 1, 2, 3 |
-| [Боевые винтовки](Weapons-Battle-Rifle) | `BattleRifle` | 14 | 1, 2 |
-| [Снайперские винтовки](Weapons-Sniper-Rifle) | `SniperRifle` | 17 | 1, 2, 3 |
-| [Ручные пулемёты](Weapons-Light-Machine-Gun) | `LightMachineGun` | 9 | 1, 2, 3 |
-| [Пулемёты](Weapons-Machine-Gun) | `MachineGun` | 10 | 1, 2, 3 |
-| [Дробовики](Weapons-Shotgun) | `Shotgun` | 12 | 1, 2, 3 |
+| [undefined](Weapons-Pistol) | `Pistol` | 24 | 1, 2, 3 |
+| [undefined](Weapons-Autopistol) | `Autopistol` | 6 | 1, 2 |
+| [undefined](Weapons-Revolver) | `Revolver` | 13 | 1, 2, 3 |
+| [undefined](Weapons-Submachine-Gun) | `SubmachineGun` | 23 | 1, 2, 3 |
+| [undefined](Weapons-Carbine) | `Carbine` | 14 | 1, 2, 3 |
+| [undefined](Weapons-Assault-Rifle) | `AssaultRifle` | 17 | 1, 2, 3 |
+| [undefined](Weapons-Battle-Rifle) | `BattleRifle` | 15 | 1, 2 |
+| [undefined](Weapons-Sniper-Rifle) | `SniperRifle` | 18 | 1, 2, 3 |
+| [undefined](Weapons-Light-Machine-Gun) | `LightMachineGun` | 9 | 1, 2, 3 |
+| [undefined](Weapons-Machine-Gun) | `MachineGun` | 10 | 1, 2, 3 |
+| [undefined](Weapons-Shotgun) | `Shotgun` | 12 | 1, 2, 3 |
 
 - [Все компоненты](Weapons-Components)
 - [Как читать характеристики оружия](Weapons--And-Ammo)
@@ -36,14 +36,13 @@
 
 ## Оружие без balance-tier
 
-- `BrowningM2HMG` — M2 Browning (Пулемёты); источник: `InventoryItem/BrowningM2HMG.lua`.
-- `Auto5_quest` — «Усмиритель» Мамаши (Дробовики); источник: `InventoryItem/vanillunique/Auto5_quest.lua`.
-- `Galil_FlagHill` — The Hired Gun (Штурмовые / battle); источник: `InventoryItem/vanillunique/Galil_FlagHill.lua`.
-- `GoldenGun` — Gold Fever (Снайперские); источник: `InventoryItem/vanillunique/GoldenGun.lua`.
-- `LionRoar` — The Lion's Roar (ПП); источник: `InventoryItem/vanillunique/LionRoar.lua`.
+- `Galil_FlagHill` — The Hired Gun (Боевые винтовки); источник: `InventoryItem/vanillunique/Galil_FlagHill.lua`.
 - `Winchester_Quest` — Confidante (Карабины); источник: `InventoryItem/vanillunique/Winchester_Quest.lua`.
-- `TexRevolver` — Custom Six-Shooter (Револьверы); источник: `InventoryItem/vanillunique/TexRevolver.lua`.
+- `BrowningM2HMG` — M2 Browning (Пулемёты); источник: `InventoryItem/BrowningM2HMG.lua`.
+- `Auto5_quest` — Ma Baxter's Argument Invalidator (Дробовики); источник: `InventoryItem/vanillunique/Auto5_quest.lua`.
 - `DragunovSVD_Custom` — Шах и Мат (Снайперские винтовки); источник: `InventoryItem/DragunovSVD_Custom.lua`.
+- `GoldenGun` — Gold Fever (Снайперские винтовки); источник: `InventoryItem/vanillunique/GoldenGun.lua`.
+- `LionRoar` — The Lion's Roar (Пистолеты-пулемёты); источник: `InventoryItem/vanillunique/LionRoar.lua`.
 
 ## Известные аномалии данных
 
@@ -58,4 +57,4 @@
 - Компонент по умолчанию отсутствует среди вариантов слота: `Sig552/Stock: UnfoldStocks`.
 - Компонент по умолчанию отсутствует среди вариантов слота: `VectorCP1/Muzzle: su`.
 
-Снимок первичного импорта: `5db078dfb2c9206f39e491a1d26b6e7f1f6f1220`. После импорта источник истины — [CSV-каталог и его схема](https://github.com/Kpoji4er/JAZZ/blob/main/docs/technical/weapons/README.md); эти wiki-страницы генерируются из него.
+Снимок первичного импорта: `09673e3a8dd397d662833fb530a3566f6596c4c0`. После импорта источник истины — [CSV-каталог и его схема](https://github.com/Kpoji4er/JAZZ/blob/main/docs/technical/weapons/README.md); эти wiki-страницы генерируются из него.

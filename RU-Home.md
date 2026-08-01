@@ -7,7 +7,8 @@
 ## Разделы
 
 - [Что такое JAZZ](RU-About)
-- [Кампания на Эрни](RU-Ernie-Campaign) — карта, квесты, ключевые сектора
+- [Кампания на Эрни](RU-Ernie-Campaign) — квесты и ключевые сектора острова
+- [Карта Grand Chien](RU-Grand-Chien-Map) — расширенная сетка, старт M1, ориентиры
 - [Бой и точность](RU-Combat-and-Accuracy)
 - [Классы оружия](RU-Weapon-Classes)
 - [Боевые действия](RU-Combat-Actions)

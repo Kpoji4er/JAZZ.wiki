@@ -1,8 +1,8 @@
 # Ernie campaign
 
-[Overview](EN-Home) · [Legion units](EN-Legion-Units) · [Legion strategy](EN-Legion-Strategy) · [Русский](RU-Ernie-Campaign)
+[Overview](EN-Home) · [Grand Chien map](EN-Grand-Chien-Map) · [Legion units](EN-Legion-Units) · [Legion strategy](EN-Legion-Strategy) · [Русский](RU-Ernie-Campaign)
 
-Source: `jazz-maps/items.lua` (sectors, quests, setpieces). Demo scope is Ernie Island; mainland data exists, full playthrough is not promised.
+Source: `jazz-maps/items.lua` (sectors, quests, setpieces). Demo scope is Ernie Island; mainland data exists, full playthrough is not promised. Expanded grid and landmark remaps: [Grand Chien map](EN-Grand-Chien-Map).
 
 ## Start
 

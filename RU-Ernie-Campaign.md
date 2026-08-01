@@ -1,8 +1,8 @@
 # Кампания на Эрни
 
-[К обзору](RU-Home) · [Юниты Легиона](RU-Legion-Units) · [Легион на стратегии](RU-Legion-Strategy) · [English](EN-Ernie-Campaign)
+[К обзору](RU-Home) · [Карта Grand Chien](RU-Grand-Chien-Map) · [Юниты Легиона](RU-Legion-Units) · [Легион на стратегии](RU-Legion-Strategy) · [English](EN-Ernie-Campaign)
 
-Источник: `jazz-maps/items.lua` (сектора, квесты, setpieces). Демо-скоуп — остров Эрни; mainland в данных есть, полный playthrough не обещан.
+Источник: `jazz-maps/items.lua` (сектора, квесты, setpieces). Демо-скоуп — остров Эрни; mainland в данных есть, полный playthrough не обещан. Расширенная сетка и переносы знакомых локаций — [карта Grand Chien](RU-Grand-Chien-Map).
 
 ## Старт
 

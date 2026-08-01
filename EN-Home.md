@@ -7,7 +7,8 @@ Bilingual showcase for the **JAZZ** overhaul of *Jagged Alliance 3*: Ernie demo,
 ## Sections
 
 - [What is JAZZ](EN-About)
-- [Ernie campaign](EN-Ernie-Campaign) — map, quests, key sectors
+- [Ernie campaign](EN-Ernie-Campaign) — island quests and key sectors
+- [Grand Chien map](EN-Grand-Chien-Map) — expanded grid, start M1, landmarks
 - [Combat and accuracy](EN-Combat-and-Accuracy)
 - [Weapon classes](EN-Weapon-Classes)
 - [Combat actions](EN-Combat-Actions)

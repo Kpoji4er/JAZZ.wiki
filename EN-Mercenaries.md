@@ -28,7 +28,7 @@ Separate PDA site: **[African Mercenary Exchange](EN-African-Mercenary-Exchange)
 
 ## IMP
 
-IMP starting gear depends on test stats and perks (weapon, armor, meds, tools). Personality pool adds **Mimicry**, **Veteran**, **Sniper** — see [perks](EN-Perks).
+IMP starting gear depends on test stats and perks (weapon, **JazzArmor_*** by Health, meds, tools). Personality pool adds **Mimicry**, **Veteran**, **Sniper** — see [perks](EN-Perks).
 
 ## Full roster (UnitData)
 

@@ -15,6 +15,7 @@
 - [Наёмники](RU-Mercenaries)
 - [Биржа A.M.E.](RU-African-Mercenary-Exchange)
 - [Перки](RU-Perks)
+- [Командная аура](RU-Officer-Aura)
 - [Юниты Легиона](RU-Legion-Units)
 - [Легион на стратегии](RU-Legion-Strategy)
 
@@ -30,6 +31,7 @@
 - [Mercenaries](EN-Mercenaries)
 - [A.M.E. Exchange](EN-African-Mercenary-Exchange)
 - [Perks](EN-Perks)
+- [Command aura](EN-Officer-Aura)
 - [Legion units](EN-Legion-Units)
 - [Legion on the strategic map](EN-Legion-Strategy)
 

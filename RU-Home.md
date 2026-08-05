@@ -16,6 +16,7 @@
 - [Каталог оружия (статы)](Weapons-Catalog)
 - [Наёмники](RU-Mercenaries) — AIM / JA1·2 волна
 - [Перки](RU-Perks) — именные vs классовые техники
+- [Командная аура](RU-Officer-Aura) — приказы AI-офицеров в бою
 - [Юниты Легиона](RU-Legion-Units) — T1–T4 и gear tier
 - [Легион на стратегии](RU-Legion-Strategy) — роли отрядов на сателлите
 

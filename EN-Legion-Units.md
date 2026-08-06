@@ -11,6 +11,8 @@ Source: `jazz-units/UnitData/JAZZ_Legion_*.lua`, quest `JAZZ_LegionTier` / `Code
 
 Satellite squad roles: [Legion strategy](EN-Legion-Strategy).
 
+On the satellite squad stack, Legion unit portraits are **schematic red badges** (not faces): family mark at the top of the shield, role silhouette below it, and class-tier dots T1–T4 under the shield. Commanders show rank insignia instead of weapons. Do not confuse them with **squad role** icons (filled shields on the map).
+
 ## Catalog: 38 UnitData
 
 37 combat + `JAZZ_Legion_Recruit`. Display names from UnitData:
@@ -55,6 +57,8 @@ Satellite squad roles: [Legion strategy](EN-Legion-Strategy).
 | 3 | FlankerT3_Pathfinder | Следопыт | 10 |
 | 4 | FlankerT4_Ranger | Рейнджер | 18 |
 
+The Skirmisher uses battle rifles with rifle modification packages and Match ammunition, not the old SMG flanker branch.
+
 ### Gunner (`Legion_Machinegunner`)
 
 | T | Id | Name | Lvl |
@@ -64,6 +68,8 @@ Satellite squad roles: [Legion strategy](EN-Legion-Strategy).
 | 2 | GunnerT2_AssaultGunner | Коммандо | 8 |
 | 3 | GunnerT3_VeteranGunner | Подавитель | 14 |
 | 4 | GunnerT4_MercGunner | Наемник Пулеметчик | 16 |
+
+The Commando deploys with a machine gun plus a guaranteed Machete and Molotov; the machete is equipped in the second hand slot.
 
 ### Leaders
 

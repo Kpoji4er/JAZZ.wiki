@@ -37,7 +37,7 @@ Optics do not make the bullet travel farther — they change weapon **specializa
 
 Penalties are multipliers: high skill does not flat-absorb cover.
 
-**Full cover** leaves roughly **half** of the open-target chance (rule of thumb: a solid rifle shot at mid range drops from about ~80% open to ~40–50% behind full cover). Partial cover and crouch/prone without cover cut less.
+**Full cover** leaves roughly **half** of the open-target chance (rule of thumb: a solid rifle shot at mid range drops from about ~80% open to ~40–50% behind full cover). Partial cover and crouch/prone without cover cut less. In a **dust storm**, cover cuts harder: about **−40** extra CTH on top of the cover penalty (dust alone does not turn hits into grazes).
 
 Chance can be affected by cover and visible target size, stance, visibility/smoke/darkness, suppression and statuses, weapon condition and components, the chosen action, and perks. The same effect should not be applied twice.
 
@@ -50,7 +50,7 @@ Chance can be affected by cover and visible target size, stance, visibility/smok
 
 ## Bleeding, pain, trauma, and medicine
 
-- Bleeding tiers **3 / 6 / 12** HP/stack/turn. Hotbar: **Field Bandage** (one use spends **one bandage per bleed stack**, each step −1 tier; **AP 5/4/3/2/1** at Medical **0/20/40/60/80**, no skill gate) and kit **Bandage**: full bleed clear, pain, infection clear, downed rally; **stabilizes** one eligible trauma (penalties one tier lighter — not healing). HP restore is **% of max HP** (at Medical 100: Small **30%** / Medium **60%** / Large **100%**; at the kit’s Medical gate — **30% of those**). Real trauma **healing** is only the field Treat Wounds operation. Trauma also applies **max HP debt** **10 / 30 / 60%**. Icons distinguish untreated / stabilized / healing. Starting hire loot: Medical **&lt; 20** → bandages only; kits by skill (AME Small only).
+- Bleeding tiers **3 / 6 / 12** HP/stack/turn. Hotbar: **Field Bandage** (one use spends **one bandage per bleed stack**, each step −1 tier; **AP 5/4/3/2/1** at Medical **0/20/40/60/80**, no skill gate) and kit **Bandage**: full bleed clear, pain, infection clear, downed rally; **stabilizes** one eligible trauma (penalties one tier lighter — not healing). HP restore is **% of max HP** (at Medical 100: Small **30%** / Medium **60%** / Large **100%**; at the kit’s Medical gate — **30% of those**). Real trauma **healing** is only the field Treat Wounds operation. **Hospital Treatment** restores HP for money and does **not** instantly clear zone trauma. Trauma also applies **max HP debt** **10 / 30 / 60%**. Icons distinguish untreated / stabilized / healing. Starting hire loot: Medical **&lt; 20** → bandages only; kits by skill (AME Small only).
 - **Heavy** bleed from hits comes from **expanding** ammo (JHP).
 - **Pain** cuts AP and accuracy including **melee** (−1 stack/turn; **clears fully when combat ends**): each solid damaging hit adds **+1** Pain (grazing scratches do not). **Morphine** immediately **clears Pain** and **blocks new stacks** while Analgesia lasts; it also refunds, once, the AP Pain already withheld at the start of the current turn. It **can rally a downed ally** (like a medkit — no HP heal) and does not stop bleeding or trauma. **AP 3/2/1** at Medical **0/40/80** (no skill gate).
 - **Blood loss** statuses by HP% (below **50 / 40 / 30 / 20 / 10 / 5 / 1%**): **−1…−7** start AP. Cleared only by raising HP. Max AP no longer scales down directly from missing HP.
@@ -66,7 +66,7 @@ Chance can be affected by cover and visible target size, stance, visibility/smok
 
 - **Miss → graze:** lower CTH means a higher chance a miss still clips the target; point-blank misses graze more often, longer ranges less so.
 - **Cover:** cover strength in the hit-chance calc sets the chance a hit becomes a graze — up to **100%** in full cover.
-- Smoke/fog/dust alone no longer force grazing hits (smoke still hurts visibility).
+- Smoke/fog/dust alone no longer force grazing hits (smoke still hurts visibility). Dust **amplifies the cover penalty** (~**−40** CTH on top of cover), so cover-grazes are more common in a storm.
 - A graze deals about **40%** damage, with no crit, no trauma / `Wounded`, and **no +1 Pain from the hit**; about **15%** chance of **light** bleed only.
 
 ## Burst recoil

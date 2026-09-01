@@ -1,6 +1,6 @@
 # Бой и точность
 
-[К обзору](RU-Home) · [Классы оружия](RU-Weapon-Classes) · [Боевые действия](RU-Combat-Actions) · [English](EN-Combat-and-Accuracy)
+[К обзору](RU-Home) · [Классы оружия](RU-Weapon-Classes) · [Боевые действия](RU-Combat-Actions) · [Тактический ИИ](RU-Tactical-AI) · [English](EN-Combat-and-Accuracy)
 
 ## Главное
 

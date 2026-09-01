@@ -1,6 +1,6 @@
 # Legion units
 
-[Overview](EN-Home) · [Legion strategy](EN-Legion-Strategy) · [Ernie campaign](EN-Ernie-Campaign) · [Русский](RU-Legion-Units)
+[Overview](EN-Home) · [Tactical AI](EN-Tactical-AI) · [Legion strategy](EN-Legion-Strategy) · [Ernie campaign](EN-Ernie-Campaign) · [Русский](RU-Legion-Units)
 
 Source: `jazz-units/UnitData/JAZZ_Legion_*.lua`, quest `JAZZ_LegionTier` / `Code/UtilityFunc.lua`, composition/prices in `jazz/Code/Legion*.lua`. Cross-checked with technical `legion-units-equipment-tiers.md`.
 

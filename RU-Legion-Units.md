@@ -1,6 +1,6 @@
 # Юниты Легиона
 
-[К обзору](RU-Home) · [Легион на стратегии](RU-Legion-Strategy) · [Кампания на Эрни](RU-Ernie-Campaign) · [English](EN-Legion-Units)
+[К обзору](RU-Home) · [Тактический ИИ](RU-Tactical-AI) · [Легион на стратегии](RU-Legion-Strategy) · [Кампания на Эрни](RU-Ernie-Campaign) · [English](EN-Legion-Units)
 
 Источник: `jazz-units/UnitData/JAZZ_Legion_*.lua`, quest `JAZZ_LegionTier` / `Code/UtilityFunc.lua`, composition/prices в `jazz/Code/Legion*.lua`.
 

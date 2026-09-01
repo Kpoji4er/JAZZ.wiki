@@ -1,6 +1,6 @@
 # Officer aura
 
-[Overview](EN-Home) · [Legion units](EN-Legion-Units) · [Perks](EN-Perks) · [Русский](RU-Officer-Aura)
+[Overview](EN-Home) · [Tactical AI](EN-Tactical-AI) · [Legion units](EN-Legion-Units) · [Perks](EN-Perks) · [Русский](RU-Officer-Aura)
 
 In combat, AI officers show **Command aura**; nearby allies get **Under aura influence**. The tooltip shows the **current order** and a small order buff; **Focus fire** also names **who**. You do not pick the order — the officer changes it from the situation, and a repeated order gradually loses weight so the squad tries other orders.
 

@@ -16,6 +16,7 @@ Bilingual showcase for the **JAZZ** overhaul of *Jagged Alliance 3*: Ernie demo,
 - [Weapon catalog (stats)](Weapons-Catalog)
 - [Mercenaries](EN-Mercenaries) — AIM / JA1·2 wave
 - [Perks](EN-Perks) — named vs class techniques
+- [Tactical AI](EN-Tactical-AI) — roles, enemy turn, smoke, night, medic
 - [Command aura](EN-Officer-Aura) — AI officer orders in combat
 - [Legion units](EN-Legion-Units) — T1–T4 and gear tier
 - [Legion on the strategic map](EN-Legion-Strategy) — satellite squad roles

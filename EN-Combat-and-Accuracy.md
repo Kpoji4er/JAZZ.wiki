@@ -1,6 +1,6 @@
 # Combat and accuracy
 
-[Overview](EN-Home) · [Weapon classes](EN-Weapon-Classes) · [Combat actions](EN-Combat-Actions) · [Русский](RU-Combat-and-Accuracy)
+[Overview](EN-Home) · [Weapon classes](EN-Weapon-Classes) · [Combat actions](EN-Combat-Actions) · [Tactical AI](EN-Tactical-AI) · [Русский](RU-Combat-and-Accuracy)
 
 ## Essentials
 

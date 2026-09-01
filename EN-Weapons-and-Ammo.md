@@ -19,7 +19,7 @@ A **sub-tier** orders close variants (magazine, RoF, range, reliability, modules
 | Mag | Magazine capacity. |
 | AP shot / reload | Attack tempo and upkeep cost. |
 | Aim | Aim clicks × value per click. |
-| BDR / range | End of the effective zone / hard shot limit. |
+| BDR / range | End of the effective zone / hard shot limit. The Overwatch number on the card is cone width **at BDR**; closer is wider, max range is a strip. |
 | Accuracy hold | How well precision holds past the effective zone (read with BDR and range). Machine guns drop over about **16 tiles** after that zone, not across the full max range. |
 | Recoil | How hard follow-up bullets lose accuracy; lower is easier to control. Platform mass, size, and cyclic rate differentiate guns in the same caliber (compact/high-RPM SMGs climb harder than heavy low-RPM ones). |
 | Modes | Single, burst, auto, and special actions. |

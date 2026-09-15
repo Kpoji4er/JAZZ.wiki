@@ -4,7 +4,7 @@
 > [Showcase RU](RU-Weapons-and-Ammo) · [Showcase EN](EN-Weapons-and-Ammo) · [Full catalog index](Weapons-Catalog)
 # Энциклопедия оружия JAZZ
 
-Это полный справочник основных классов стрелкового оружия: 161 предметов, 144 обычных tiered-вариантов, 10 уникальных и 7 пока без balance-tier. Числа берутся из канонических таблиц документации, а не из Google Sheets.
+Это полный справочник основных классов стрелкового оружия: 165 предметов, 148 обычных tiered-вариантов, 10 уникальных и 7 пока без balance-tier. Числа берутся из канонических таблиц документации, а не из Google Sheets.
 
 ## Как устроены тиры
 
@@ -21,11 +21,11 @@
 | [undefined](Weapons-Pistol) | `Pistol` | 24 | 1, 2, 3 |
 | [undefined](Weapons-Autopistol) | `Autopistol` | 6 | 1, 2 |
 | [undefined](Weapons-Revolver) | `Revolver` | 13 | 1, 2, 3 |
-| [undefined](Weapons-Submachine-Gun) | `SubmachineGun` | 23 | 1, 2, 3 |
-| [undefined](Weapons-Carbine) | `Carbine` | 14 | 1, 2, 3 |
-| [undefined](Weapons-Assault-Rifle) | `AssaultRifle` | 17 | 1, 2, 3 |
+| [undefined](Weapons-Submachine-Gun) | `SubmachineGun` | 24 | 1, 2, 3 |
+| [undefined](Weapons-Carbine) | `Carbine` | 15 | 1, 2, 3 |
+| [undefined](Weapons-Assault-Rifle) | `AssaultRifle` | 18 | 1, 2, 3 |
 | [undefined](Weapons-Battle-Rifle) | `BattleRifle` | 15 | 1, 2 |
-| [undefined](Weapons-Sniper-Rifle) | `SniperRifle` | 18 | 1, 2, 3 |
+| [undefined](Weapons-Sniper-Rifle) | `SniperRifle` | 19 | 1, 2, 3 |
 | [undefined](Weapons-Light-Machine-Gun) | `LightMachineGun` | 9 | 1, 2, 3 |
 | [undefined](Weapons-Machine-Gun) | `MachineGun` | 10 | 1, 2, 3 |
 | [undefined](Weapons-Shotgun) | `Shotgun` | 12 | 1, 2, 3 |
